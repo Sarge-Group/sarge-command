@@ -3,7 +3,7 @@
  * - Navigations: network first (so updates arrive), fall back to the cached shell offline.
  * - Other same-origin GETs: cache first, then network (and remember it).
  * All data lives in the browser (localStorage); the worker never touches it. */
-const CACHE = 'sarge-command-v4';
+const CACHE = 'sarge-command-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/icon.svg'];
 
 self.addEventListener('install', (event) => {
