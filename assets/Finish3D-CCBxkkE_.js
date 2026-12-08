@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-Dyt9_trz.js";var n=e(t(),1);function r({onDone:e}){return(0,n.useEffect)(()=>{e()},[e]),null}export{r as default};
