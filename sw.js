@@ -6,7 +6,7 @@
  * - skipWaiting + clients.claim: a new worker takes over straight away; the page reloads once
  *   (see src/main.tsx) so the new build shows straight away.
  * All data lives in the browser (localStorage); the worker never touches it. */
-const CACHE = 'sarge-command-v7';
+const CACHE = 'sarge-command-v8';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/icon.svg'];
 
 const fresh = (url) => new Request(url, { cache: 'no-store', credentials: 'same-origin' });
